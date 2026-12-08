@@ -3,17 +3,7 @@
   <img src="assets/header-es-light.svg" width="960" alt="Bastián Tapia — Desarrollador Full Stack">
 </picture>
 
-<div align="right">
-
-[🇨🇱 ES](README.md) · [🇬🇧 EN](README.en.md)
-
-</div>
-
-[Portafolio](https://bastiantapia.dev) · [LinkedIn](https://www.linkedin.com/in/bastiantapia07/) · [Contacto](mailto:bastiantapia.dev@gmail.com)
-
-## Sobre mí
-
-Trabajo en el ciclo completo de desarrollo, desde el levantamiento de requerimientos y el diseño de arquitectura hasta la implementación, integración y validación de soluciones. Mi enfoque combina responsabilidad técnica, calidad del código, mantenibilidad y mejora continua, aplicando principios SOLID y Clean Code.
+[Portafolio profesional](https://bastiantapia.dev) · [LinkedIn](https://www.linkedin.com/in/bastiantapia07/) · [Contacto](mailto:bastiantapia.dev@gmail.com) · [🇬🇧 English](README.en.md)
 
 ## Experiencia profesional
 
@@ -53,12 +43,12 @@ Arquitectura modular, documentación técnica, pruebas, control de versiones y v
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=212121&amp;text_color=F2F2F2&amp;title_color=E0A875&amp;icon_color=E0A875&amp;border_color=383838">
-  <img width="390" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=F0F2F3&amp;text_color=212326&amp;title_color=98491F&amp;icon_color=98491F&amp;border_color=DDE0E2">
+  <img width="390" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=FAFAFA&amp;text_color=212326&amp;title_color=98491F&amp;icon_color=98491F&amp;border_color=DDE0E2">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=212121&amp;color=B5B5B5&amp;line=E0A875&amp;point=E0A875&amp;hide_border=true">
-  <img width="650" alt="Actividad de contribuciones" src="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=F0F2F3&amp;color=54585C&amp;line=98491F&amp;point=98491F&amp;hide_border=true">
+  <img width="650" alt="Actividad de contribuciones" src="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=FAFAFA&amp;color=54585C&amp;line=98491F&amp;point=98491F&amp;hide_border=true">
 </picture>
 
 ![Visualizaciones](https://komarev.com/ghpvc/?username=BlackDFCN&color=98491F&style=flat-square&label=Visualizaciones)
