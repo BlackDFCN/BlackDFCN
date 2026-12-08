@@ -1,31 +1,17 @@
-[Español](README.md) · [English](README.en.md)
-
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-es-dark.svg">
-  <img src="assets/header-es-light.svg" width="900" alt="Bastián Tapia — Full Stack Developer">
+  <img src="assets/header-es-light.svg" width="960" alt="Bastián Tapia — Desarrollador Full Stack">
 </picture>
 
-# Hola, soy Bastián Tapia
+<div align="right">
 
-**Ingeniero en Ejecución en Computación e Informática | Desarrollador Full Stack**
-
-Ingeniería de software · Arquitectura · Integraciones · Automatización
-
-Talca, Chile
-
-[Portafolio profesional](https://bastiantapia.dev) · [LinkedIn](https://www.linkedin.com/in/bastiantapia07/) · [Contacto](mailto:bastiantapia.dev@gmail.com)
-
-![Visualizaciones](https://komarev.com/ghpvc/?username=BlackDFCN&color=98491F&style=flat-square&label=Visualizaciones)
+[🇨🇱 ES](README.md) · [🇬🇧 EN](README.en.md)
 
 </div>
 
----
+[Portafolio](https://bastiantapia.dev) · [LinkedIn](https://www.linkedin.com/in/bastiantapia07/) · [Contacto](mailto:bastiantapia.dev@gmail.com)
 
 ## Sobre mí
-
-Soy Ingeniero en Ejecución en Computación e Informática y Desarrollador Full Stack, orientado al desarrollo de aplicaciones web, APIs y soluciones de automatización.
 
 Trabajo en el ciclo completo de desarrollo, desde el levantamiento de requerimientos y el diseño de arquitectura hasta la implementación, integración y validación de soluciones. Mi enfoque combina responsabilidad técnica, calidad del código, mantenibilidad y mejora continua, aplicando principios SOLID y Clean Code.
 
@@ -59,12 +45,7 @@ Práctica profesional remunerada mediante contrato temporal por proyecto.
 
 ## Competencias técnicas
 
-- **Lenguajes:** TypeScript, JavaScript, HTML y CSS.
-- **Frontend:** React, Next.js.
-- **Backend:** Node.js, NestJS, APIs e integraciones.
-- **Datos:** PostgreSQL, Supabase.
-- **Infraestructura y DevOps:** Git, Docker, CI/CD, Azure DevOps, Backstage y Google Cloud Platform.
-- **Ingeniería de software:** arquitectura modular, documentación, control de versiones, pruebas y validación de cambios.
+Arquitectura modular, documentación técnica, pruebas, control de versiones y validación de cambios.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-54585C?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-54585C?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-54585C?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-54585C?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-54585C?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-54585C?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-54585C?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-54585C?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-54585C?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-54585C?style=flat-square&logo=docker&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-54585C?style=flat-square&logo=azuredevops&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-54585C?style=flat-square&logo=googlecloud&logoColor=white)
 
@@ -72,15 +53,17 @@ Práctica profesional remunerada mediante contrato temporal por proyecto.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=212121&amp;text_color=F2F2F2&amp;title_color=E0A875&amp;icon_color=E0A875&amp;border_color=383838">
-  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=FFFFFF&amp;text_color=212326&amp;title_color=98491F&amp;icon_color=98491F&amp;border_color=DDE0E2">
+  <img width="390" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=F0F2F3&amp;text_color=212326&amp;title_color=98491F&amp;icon_color=98491F&amp;border_color=DDE0E2">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=212121&amp;color=B5B5B5&amp;line=E0A875&amp;point=E0A875&amp;hide_border=true">
-  <img alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=FFFFFF&amp;color=54585C&amp;line=98491F&amp;point=98491F&amp;hide_border=true">
+  <img width="650" alt="Actividad de contribuciones" src="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=F0F2F3&amp;color=54585C&amp;line=98491F&amp;point=98491F&amp;hide_border=true">
 </picture>
 
-<sub>Estadísticas públicas estimadas por servicios externos; pueden excluir actividad privada.</sub>
+![Visualizaciones](https://komarev.com/ghpvc/?username=BlackDFCN&color=98491F&style=flat-square&label=Visualizaciones)
+
+<sub>Datos públicos; pueden excluir actividad privada.</sub>
 
 ## Formación académica
 
@@ -100,14 +83,3 @@ Técnico Profesional en Telecomunicaciones · 2019–2020
 
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-54585C?style=flat-square&logo=googlecloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-54585C?style=flat-square&logo=kubernetes&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-54585C?style=flat-square&logo=scrumalliance&logoColor=white)
 
-## Contacto profesional
-
-Conoce más sobre mi trayectoria, competencias y trabajo en los siguientes canales:
-
-- **Portafolio:** [bastiantapia.dev](https://bastiantapia.dev)
-- **LinkedIn:** [Bastián Tapia](https://www.linkedin.com/in/bastiantapia07/)
-- **Correo:** [bastiantapia.dev@gmail.com](mailto:bastiantapia.dev@gmail.com)
-
----
-
-<div align="center"><sub>Desarrollo de software con enfoque en calidad, responsabilidad técnica y mejora continua.</sub></div>
