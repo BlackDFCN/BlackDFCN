@@ -2,7 +2,10 @@
 
 <div align="center">
 
-<img src="assets/header-en.svg" width="900" alt="Bastián Tapia — Full Stack Developer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-en-dark.svg">
+  <img src="assets/header-en-light.svg" width="900" alt="Bastián Tapia — Full Stack Developer">
+</picture>
 
 # Hi, I'm Bastián Tapia
 
@@ -14,7 +17,7 @@ Talca, Chile
 
 [Professional portfolio](https://bastiantapia.dev) · [LinkedIn](https://www.linkedin.com/in/bastiantapia07/) · [Contact](mailto:bastiantapia.dev@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=BlackDFCN&color=087c71&style=flat-square&label=Profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=BlackDFCN&color=98491F&style=flat-square&label=Profile+views)
 
 </div>
 
@@ -63,13 +66,19 @@ Paid professional internship under a temporary project contract.
 - **Infrastructure and DevOps:** Git, Docker, CI/CD, Azure DevOps, Backstage and Google Cloud Platform.
 - **Software engineering:** modular architecture, documentation, version control, testing and change validation.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-786500?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-087E9C?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-20232A?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-B51D42?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-187A59?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-C44530?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1976B9?style=flat-square&logo=docker&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-3569B9?style=flat-square&logo=googlecloud&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-54585C?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-54585C?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-54585C?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-54585C?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-54585C?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-54585C?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-54585C?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-54585C?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-54585C?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-54585C?style=flat-square&logo=docker&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-54585C?style=flat-square&logo=azuredevops&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-54585C?style=flat-square&logo=googlecloud&logoColor=white)
 
 ## Development activity
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=BlackDFCN&show_icons=true&theme=transparent&hide_border=true&title_color=159b87&icon_color=159b87)](https://github.com/BlackDFCN?tab=overview)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=212121&amp;text_color=F2F2F2&amp;title_color=E0A875&amp;icon_color=E0A875&amp;border_color=383838">
+  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=BlackDFCN&amp;show_icons=true&amp;bg_color=FFFFFF&amp;text_color=212326&amp;title_color=98491F&amp;icon_color=98491F&amp;border_color=DDE0E2">
+</picture>
 
-[![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&theme=github-compact&hide_border=true)](https://github.com/BlackDFCN?tab=overview)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=212121&amp;color=B5B5B5&amp;line=E0A875&amp;point=E0A875&amp;hide_border=true">
+  <img alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=BlackDFCN&amp;bg_color=FFFFFF&amp;color=54585C&amp;line=98491F&amp;point=98491F&amp;hide_border=true">
+</picture>
 
 <sub>Public statistics estimated by external services; private activity may be excluded.</sub>
 
@@ -89,7 +98,7 @@ Professional technical education in telecommunications · 2019–2020
 - Artificial Intelligence and Productivity — February 2025.
 - Scrum Foundation Professional Certificate — May 2023.
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-3569B9?style=flat-square&logo=googlecloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-087C71?style=flat-square&logo=scrumalliance&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-54585C?style=flat-square&logo=googlecloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-54585C?style=flat-square&logo=kubernetes&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-54585C?style=flat-square&logo=scrumalliance&logoColor=white)
 
 ## Professional contact
 
